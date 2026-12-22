@@ -1,0 +1,584 @@
+[19/12/2026 01:58 ص] ......: <!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#090d18">
+<meta name="description" content="JOVIX - نصنع حلولاً رقمية ومواقع وتطبيقات تساعد أعمالك على النمو.">
+<title>JOVIX | نصنع المستقبل الرقمي</title>
+
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800;900&display=swap');
+
+:root {
+  --bg:#090d18;
+  --panel:#111827;
+  --panel2:#151e30;
+  --gold:#d6b36a;
+  --gold2:#f1d99d;
+  --white:#f6f5f1;
+  --muted:#a5adbd;
+  --line:rgba(214,179,106,.2);
+}
+
+* {box-sizing:border-box;margin:0;padding:0}
+html {scroll-behavior:smooth}
+body {
+  font-family:'Cairo',sans-serif;
+  background:var(--bg);
+  color:var(--white);
+  line-height:1.8;
+}
+a {color:inherit;text-decoration:none}
+button,input,textarea,select {font:inherit}
+.container {width:min(1120px,90%);margin:auto}
+
+header {
+  position:sticky;top:0;z-index:20;
+  background:rgba(9,13,24,.94);
+  backdrop-filter:blur(15px);
+  border-bottom:1px solid var(--line);
+}
+.nav {
+  min-height:78px;display:flex;
+  align-items:center;justify-content:space-between;
+  gap:20px;
+}
+.logo {
+  font-size:29px;font-weight:900;
+  letter-spacing:2px;color:var(--gold);
+}
+.logo span {color:white}
+.nav-links {display:flex;gap:27px;align-items:center}
+.nav-links a {color:#d4d8e0;font-size:14px}
+.nav-links a:hover {color:var(--gold)}
+.menu-btn {
+  display:none;background:none;border:1px solid var(--line);
+  color:white;padding:7px 12px;border-radius:8px;
+  cursor:pointer;
+}
+
+.btn {
+  display:inline-flex;align-items:center;
+  justify-content:center;gap:8px;
+  background:linear-gradient(135deg,var(--gold2),var(--gold));
+  color:#11131a;font-weight:800;
+  padding:12px 23px;border-radius:9px;
+  border:0;cursor:pointer;transition:.25s;
+}
+.btn:hover {transform:translateY(-3px);box-shadow:0 10px 30px #d6b36a30}
+.btn-outline {
+  background:transparent;color:var(--gold);
+  border:1px solid var(--gold);
+}
+.btn-outline:hover {background:#d6b36a15}
+
+.hero {
+  min-height:650px;display:flex;align-items:center;
+  position:relative;overflow:hidden;
+  background:
+  radial-gradient(ellipse at 15% 35%,#b68d3820,transparent 45%),
+  radial-gradient(ellipse at 85% 80%,#263f6a30,transparent 45%);
+}
+.hero-grid {
+  display:grid;grid-template-columns:1.1fr .9fr;
+  align-items:center;gap:45px;padding:85px 0;
+}
+.eyebrow {
+  color:var(--gold);font-weight:700;
+  letter-spacing:2px;font-size:13px;
+}
+.hero h1 {
+  font-size:clamp(38px,6vw,68px);
+  line-height:1.35;margin:18px 0;
+}
+.hero h1 span {
+  color:var(--gold);
+}
+.hero p {color:var(--muted);max-width:570px;margin-bottom:28px}
+.hero-actions {display:flex;gap:13px;flex-wrap:wrap}
+.hero-visual {
+  border:1px solid var(--line);border-radius:25px;
+  min-height:350px;padding:25px;
+  background:linear-gradient(145deg,#192337,#0e1523);
+  box-shadow:0 25px 80px #0008;
+  display:flex;align-items:center;justify-content:center;
+  position:relative;
+}
+.orbit {
+  width:240px;height:240px;border:1px solid #d6b36a65;
+  border-radius:50%;display:flex;align-items:center;
+  justify-content:center;position:relative;
+  box-shadow:0 0 70px #d6b36a12;
+}
+.orbit:before,.orbit:after {
+  content:"";position:absolute;border:1px solid #d6b36a35;
+  border-radius:50%;
+}
+.orbit:before {inset:22px}
+.orbit:after {inset:-22px}
+.orbit strong {font-size:70px;color:var(--gold);font-weight:900}
+.float-tag {
+  position:absolute;background:#202d42;
+  border:1px solid var(--line);padding:10px 15px;
+  border-radius:9px;font-size:12px;color:var(--gold2);
+}
+.tag1 {top:35px;right:15px}
+.tag2 {bottom:35px;left:15px}
+
+section {padding:90px 0}
+.section-head {text-align:center;margin-bottom:45px}
+.section-head .eyebrow {margin-bottom:8px;display:block}
+.section-head h2 {font-size:clamp(28px,4vw,40px)}
+.section-head p {color:var(--muted);margin-top:10px}
+ .services {
+  display:grid;grid-template-columns:repeat(3,1fr);gap:20px;
+}
+.card {
+  background:var(--panel);border:1px solid #ffffff12;
+  border-radius:16px;padding:27px;
+  transition:.3s;
+}
+.card:hover {
+  transform:translateY(-7px);
+  border-color:var(--gold);
+}
+.icon {
+  width:55px;height:55px;border-radius:13px;
+  background:#d6b36a18;color:var(--gold);
+  display:grid;place-items:center;
+  font-size:27px;margin-bottom:17px;
+}
+.card h3 {font-size:20px;margin-bottom:9px}
+.card p {color:var(--muted);font-size:14px}
+
+.about {
+  background:linear-gradient(120deg,#101a2b,#0b111e);
+  border-block:1px solid var(--line);
+}
+.about-grid {
+  display:grid;grid-template-columns:1fr 1fr;
+  gap:45px;align-items:center;
+}
+.about h2 {font-size:36px;margin:12px 0}
+.about p {color:var(--muted);margin-bottom:17px}
+.points {display:grid;gap:12px;margin:25px 0}
+.point {color:#e9e9e9;font-size:14px}
+.point span {color:var(--gold);margin-left:9px}
+.about-box {
+  border:1px solid var(--line);border-radius:20px;
+  background:var(--panel);padding:35px;text-align:center;
+}
+.about-box .big {font-size:75px;color:var(--gold);font-weight:900}
+.about-box h3 {font-size:24px}
+.about-box p {margin:10px auto 0;max-width:320px}
+
+.projects {
+  display:grid;grid-template-columns:repeat(3,1fr);gap:20px;
+}
+.project {
+  overflow:hidden;border:1px solid #ffffff16;
+  border-radius:15px;background:var(--panel);
+}
+.project-top {
+  height:170px;display:grid;place-items:center;
+  font-size:44px;color:var(--gold);
+  background:linear-gradient(135deg,#1c2a40,#101522);
+}
+.project-content {padding:20px}
+.project-content h3 {margin-bottom:7px}
+.project-content p {font-size:13px;color:var(--muted)}
+.project-label {
+  display:inline-block;color:var(--gold);
+  background:#d6b36a15;border-radius:20px;
+  padding:4px 10px;font-size:11px;margin-bottom:10px;
+}
+
+.steps {
+  display:grid;grid-template-columns:repeat(4,1fr);gap:15px;
+}
+.step {
+  background:var(--panel);padding:22px;
+  border-radius:13px;border:1px solid #ffffff12;
+}
+.step b {color:var(--gold);font-size:28px}
+.step h3 {font-size:17px;margin:8px 0}
+.step p {font-size:13px;color:var(--muted)}
+
+.contact {
+  background:radial-gradient(ellipse at center,#1b2940,#090d18 70%);
+}
+.contact-grid {
+  display:grid;grid-template-columns:.8fr 1.2fr;
+  gap:35px;align-items:start;
+}
+.contact-info p {color:var(--muted);margin:12px 0 22px}
+.contact-form {
+  background:var(--panel);padding:27px;
+  border:1px solid var(--line);border-radius:16px;
+}
+.field {margin-bottom:15px}
+.field label {display:block;font-size:13px;margin-bottom:7px;color:#ddd}
+.field input,.field textarea,.field select {
+  width:100%;padding:12px;background:#0b1220;
+  color:white;border:1px solid #ffffff20;
+  border-radius:8px;outline:none;
+}
+.field input:focus,.field textarea:focus {
+  border-color:var(--gold);
+}
+.field textarea {min-height:110px;resize:vertical}
+.contact-form .btn {width:100%}
+
+footer {
+  border-top:1px solid var(--line);
+  padding:27px 0;text-align:center;
+  color:var(--muted);font-size:13px;
+}
+footer strong {color:var(--gold)}
+.whatsapp {
+  position:fixed;bottom:20px;left:20px;
+  z-index:15;width:55px;height:55px;
+  border-radius:50%;background:#20bd70;
+  color:white;display:grid;place-items:center;
+  font-size:24px;box-shadow:0 5px 25px #0008;
+}
+.reveal {
+  opacity:0;transform:translateY(20px);
+  transition:opacity .7s,transform .7s;
+}
+.reveal.visible {opacity:1;transform:translateY(0)}
+
+@media(max-width:850px) {
+  .nav-links {
+    display:none;position:absolute;top:78px;
+    right:0;width:100%;padding:22px;
+    background:#0d1422;border-bottom:1px solid var(--line);
+    flex-direction:column;align-items:stretch;
+  }
+  .nav-links.open {display:flex}
+  .menu-btn {display:block}
+  .nav>.btn {display:none}
+  .hero-grid,.about-grid,.contact-grid {grid-template-columns:1fr}
+ .hero {min-height:auto}
+  .hero-grid {padding:65px 0}
+  .services,.projects {grid-template-columns:repeat(2,1fr)}
+  .steps {grid-template-columns:repeat(2,1fr)}
+}
+@media(max-width:550px) {
+  section {padding:65px 0}
+  .services,.projects,.steps {grid-template-columns:1fr}
+  .hero-visual {min-height:290px}
+  .orbit {width:185px;height:185px}
+  .orbit strong {font-size:55px}
+  .hero h1 {font-size:39px}
+  .about-box {padding:25px}
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <div class="container nav">
+    <a class="logo" href="#home">J<span>O</span>VIX.</a>
+    <nav class="nav-links" id="navLinks">
+      <a href="#home">الرئيسية</a>
+      <a href="#services">خدماتنا</a>
+      <a href="#about">من نحن</a>
+      <a href="#projects">أعمالنا</a>
+      <a href="#contact">تواصل معنا</a>
+    </nav>
+    <a class="btn" href="#contact">اطلب خدمتك</a>
+    <button class="menu-btn" id="menuBtn" aria-label="فتح القائمة">☰</button>
+  </div>
+</header>
+
+<main>
+<section class="hero" id="home">
+  <div class="container hero-grid">
+    <div>
+      <div class="eyebrow">JOVIX DIGITAL SOLUTIONS</div>
+      <h1>نحوّل أفكارك<br>إلى <span>واقع رقمي</span></h1>
+      <p>
+        نصنع تجارب رقمية حديثة تساعد الشركات
+        وأصحاب المشاريع على بناء حضور احترافي
+        والوصول إلى عملائهم بطريقة أفضل.
+      </p>
+      <div class="hero-actions">
+        <a href="#contact" class="btn">ابدأ مشروعك الآن</a>
+        <a href="#projects" class="btn btn-outline">اكتشف أعمالنا</a>
+      </div>
+    </div>
+
+    <div class="hero-visual">
+      <div class="float-tag tag1">الإبداع × التقنية</div>
+      <div class="orbit"><strong>J</strong></div>
+      <div class="float-tag tag2">نصنع المستقبل</div>
+    </div>
+  </div>
+</section>
+
+<section id="services">
+  <div class="container">
+    <div class="section-head">
+      <span class="eyebrow">WHAT WE DO</span>
+      <h2>خدماتنا الرقمية</h2>
+      <p>حلول عملية مصممة لتطوير أعمالك.</p>
+    </div>
+
+    <div class="services">
+      <article class="card reveal">
+        <div class="icon">🌐</div>
+        <h3>تصميم المواقع</h3>
+        <p>مواقع احترافية للشركات والمتاجر والخدمات، بتصميم متجاوب وسهل الاستخدام.</p>
+      </article>
+      <article class="card reveal">
+        <div class="icon">📱</div>
+        <h3>تطوير التطبيقات</h3>
+        <p>نماذج وتطبيقات مخصصة لتنظيم الخدمات والطلبات وعرض المنتجات.</p>
+      </article>
+      <article class="card reveal">
+        <div class="icon">🎨</div>
+        <h3>الهوية البصرية</h3>
+        <p>تصميم هوية وشعارات وواجهات تمنح مشروعك شخصية مميزة.</p>
+      </article>
+      <article class="card reveal">
+        <div class="icon">🛒</div>
+        <h3>المتاجر الإلكترونية</h3>
+        <p>واجهات لعرض المنتجات وتسهيل وصول العملاء إلى طلباتهم.</p>
+      </article>
+      <article class="card reveal">
+        <div class="icon">⚙️</div>
+        <h3>حلول رقمية</h3>
+        <p>أدوات ونماذج رقمية تساعد على تنظيم العمل وتوفير الوقت.</p>
+      </article>
+      <article class="card reveal">
+        <div class="icon">🚀</div>
+        <h3>تطوير المشاريع</h3>
+        <p>نساعدك على تحويل فكرتك إلى نموذج رقمي واضح قابل للتطوير.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="about" id="about">
+  <div class="container about-grid">
+    <div class="reveal">
+      <span class="eyebrow">ABOUT JOVIX</span>
+      <h2>أفكار كبيرة.<br><span style="color:var(--gold)">حلول ذكية.</span></h2>
+      <p>
+        JOVIX علامة رقمية تهدف إلى تقديم حلول تقنية
+        وتصاميم عصرية تساعد أصحاب الأعمال على
+        تقديم خدماتهم بصورة أكثر احترافية.
+      </p>
+      <div class="points">
+        <div class="point"><span>✦</span> تصميم يناسب احتياجات كل مشروع.</div>
+        <div class="point"><span>✦</span> تجربة استخدام سهلة وواضحة.</div>
+        <div class="point"><span>✦</span> اهتمام بالتفاصيل والجودة.</div>
+        <div class="point"><span>✦</span> قابلية التطوير والتوسع مستقبلاً.</div>
+      </div>
+      <a href="#contact" class="btn">لنتحدث عن فكرتك</a>
+    </div>
+[19/12/2026 01:58 ص] ......: <div class="about-box reveal">
+      <div class="big">J</div>
+      <h3>JOVIX</h3>
+      <p>نؤمن أن كل فكرة عظيمة تستحق فرصة لتصبح واقعاً.</p>
+    </div>
+  </div>
+</section>
+
+<section id="projects">
+  <div class="container">
+    <div class="section-head">
+      <span class="eyebrow">OUR PORTFOLIO</span>
+      <h2>نماذج من أعمالنا</h2>
+      <p>أمثلة توضيحية للخدمات والمشاريع التي يمكن تنفيذها.</p>
+    </div>
+
+    <div class="projects">
+      <article class="project reveal">
+        <div class="project-top">🏗️</div>
+        <div class="project-content">
+          <span class="project-label">نموذج تجريبي</span>
+          <h3>التقوى للخدمات الإنشائية</h3>
+          <p>فكرة تطبيق لعرض خدمات البناء والرافعات والأسعار وطرق التواصل.</p>
+        </div>
+      </article>
+
+      <article class="project reveal">
+        <div class="project-top">🏢</div>
+        <div class="project-content">
+          <span class="project-label">نموذج توضيحي</span>
+          <h3>موقع شركة</h3>
+          <p>واجهة تعريفية تعرض نشاط الشركة وخدماتها ومعلومات الاتصال.</p>
+        </div>
+      </article>
+
+      <article class="project reveal">
+        <div class="project-top">🛍️</div>
+        <div class="project-content">
+          <span class="project-label">نموذج توضيحي</span>
+          <h3>متجر إلكتروني</h3>
+          <p>واجهة عصرية لاستعراض المنتجات والتواصل بشأن الطلبات.</p>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="container">
+    <div class="section-head">
+      <span class="eyebrow">HOW WE WORK</span>
+      <h2>كيف نعمل؟</h2>
+      <p>خطوات واضحة من الفكرة حتى التسليم.</p>
+    </div>
+    <div class="steps">
+      <div class="step reveal">
+        <b>01</b>
+        <h3>نستمع لفكرتك</h3>
+        <p>نفهم احتياجات مشروعك والأهداف المطلوبة.</p>
+      </div>
+      <div class="step reveal">
+        <b>02</b>
+        <h3>نخطط ونصمم</h3>
+        <p>نضع تصوراً مناسباً لشكل الحل الرقمي.</p>
+      </div>
+      <div class="step reveal">
+        <b>03</b>
+        <h3>نطور المشروع</h3>
+        <p>نعمل على تنفيذ النموذج ومراجعته.</p>
+      </div>
+      <div class="step reveal">
+        <b>04</b>
+        <h3>نسلم العمل</h3>
+        <p>نراجع النتيجة ونجهز المشروع للتسليم.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <div class="container">
+    <div class="section-head">
+      <span class="eyebrow">LET'S TALK</span>
+      <h2>لديك فكرة؟ لنبدأ معاً</h2>
+      <p>أخبرنا عن مشروعك وسنساعدك في تحديد الخطوة المناسبة.</p>
+    </div>
+
+    <div class="contact-grid">
+      <div class="contact-info">
+        <h2>تواصل مع JOVIX</h2>
+        <p>
+          اكتب تفاصيل مشروعك، وسنجهز لك تصوراً أولياً
+          للخدمة المطلوبة.
+        </p>
+        <p>✦ تصميم وتطوير رقمي</p>
+        <p>✦ حلول للشركات والمشاريع الصغيرة</p>
+        <p>✦ تواصل مباشر عبر واتساب</p>
+      </div>
+
+      <form class="contact-form" id="contactForm">
+        <div class="field">
+          <label for="name">الاسم</label>
+          <input id="name" type="text" placeholder="اكتب اسمك" required>
+        </div>
+        <div class="field">
+          <label for="service">الخدمة المطلوبة</label>
+          <select id="service" required>
+            <option value="">اختر الخدمة</option>
+            <option>تصميم موقع إلكتروني</option>
+            <option>تطوير تطبيق</option>
+            <option>متجر إلكتروني</option>
+            <option>هوية بصرية</option>
+            <option>خدمة أخرى</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="details">تفاصيل المشروع</label>
+          <textarea id="details" placeholder="اشرح لنا فكرتك..." required></textarea>
+        </div>
+        <button type="submit" class="btn">إرسال الطلب عبر واتساب</button>
+      </form>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="container">
+    <strong>JOVIX</strong> © <span id="year"></span> جميع الحقوق محفوظة.
+    <br>نصنع المستقبل الرقمي.
+  </div>
+</footer>
+
+<a class="whatsapp" id="whatsappLink" href="#contact" aria-label="تواصل واتساب">✆</a>
+ <script>
+const menuBtn = document.getElementById('menuBtn');
+const navLinks = document.getElementById('navLinks');
+
+menuBtn.addEventListener('click', () => {
+  navLinks.classList.toggle('open');
+});
+
+document.querySelectorAll('.nav-links a').forEach(link => {
+  link.addEventListener('click', () => navLinks.classList.remove('open'));
+});
+
+document.getElementById('year').textContent = new Date().getFullYear();
+
+// ضع رقم واتساب JOVIX مكان الصفر أدناه.
+// استخدم رمز الدولة دون علامة + أو أصفار البداية.
+const JOVIX_PHONE = '963945720204';
+
+function openWhatsApp(message) {
+  if (!/^963\d{8,12}$/.test(JOVIX_PHONE)) {
+    alert('يرجى ضبط رقم واتساب JOVIX أولاً داخل الكود.');
+    return;
+  }
+  const url = 'https://wa.me/' + JOVIX_PHONE +
+    '?text=' + encodeURIComponent(message);
+  window.open(url, '_blank');
+}
+
+document.getElementById('whatsappLink').addEventListener('click', e => {
+  e.preventDefault();
+  openWhatsApp('مرحباً JOVIX، أريد الاستفسار عن خدماتكم.');
+});
+
+document.getElementById('contactForm').addEventListener('submit', e => {
+  e.preventDefault();
+
+  const name = document.getElementById('name').value.trim();
+  const service = document.getElementById('service').value;
+  const details = document.getElementById('details').value.trim();
+
+  if (!name || !service || !details) {
+    alert('يرجى تعبئة جميع الحقول.');
+    return;
+  }
+
+  const message =
+    'مرحباً JOVIX\n' +
+    'الاسم: ' + name + '\n' +
+    'الخدمة: ' + service + '\n' +
+    'التفاصيل: ' + details;
+
+  openWhatsApp(message);
+});
+
+const observer = new IntersectionObserver(entries => {
+  entries.forEach(entry => {
+    if (entry.isIntersecting) {
+      entry.target.classList.add('visible');
+      observer.unobserve(entry.target);
+    }
+  });
+}, {threshold:0.12});
+
+document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+</script>
+
+</body>
+</html>
